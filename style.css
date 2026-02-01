@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.controls {
+    margin-top: 10px;
+}
+
+#clear-button {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#drawing-area {
+    border: 2px solid #333;
+    cursor: crosshair;
+}
+
+#path {
+    fill: none;
+    stroke: black;
+    stroke-width: 2;
+}
